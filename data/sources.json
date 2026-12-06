@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "rules": {
   "auto_min_urls": 2,
   "demote_days": 90,
@@ -640,7 +640,7 @@
      "kind": "巡回先",
      "fixed": true,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "厚生労働省 医療等情報利活用ワーキンググループ",
@@ -708,7 +708,7 @@
      "kind": "巡回先",
      "fixed": true,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "厚生労働省 医療用医薬品の供給状況",
@@ -797,7 +797,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "内閣感染症危機管理統括庁",
@@ -817,7 +817,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "感染症DXの調査で追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "内閣官房（新型インフルエンザ等対策推進会議の資料）",
@@ -838,7 +838,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "感染症DXの調査で追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "内閣府 医療等情報の利活用の推進に関する検討会（資料）",
@@ -858,7 +858,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "掲載実績から追加（8/28〜10/2の出典）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "WAM NET 介護保険最新情報",
@@ -877,7 +877,7 @@
      "kind": "巡回先",
      "fixed": true,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "e-Gov パブリック・コメント",
@@ -995,7 +995,7 @@
      "kind": "巡回先",
      "fixed": true,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "DX審査支払機構（医療情報基盤・診療報酬審査支払機構）",
@@ -1019,7 +1019,7 @@
      "status": "active",
      "added": "2026-10-01",
      "added_reason": "情報源に追加（支払基金の名称変更に合わせて）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "AMED（日本医療研究開発機構）",
@@ -1038,7 +1038,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "国民健康保険中央会 ケアプランデータ連携システム",
@@ -1056,7 +1056,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-03"
+     "last_used": "2026-12-07"
     },
     {
      "name": "JIHS 感染症情報提供サイト",
@@ -1076,7 +1076,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "感染症DXの調査で追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "JIHS AMR臨床リファレンスセンター（J-SIPHE・OASCIS）",
@@ -1097,7 +1097,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "感染症DXの調査で追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "JANIS（院内感染対策サーベイランス）",
@@ -1117,7 +1117,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "感染症DXの調査で追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "日本医療機能評価機構 医療安全情報",
@@ -1137,7 +1137,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-05"
+     "last_used": "2026-12-07"
     }
    ]
   },
@@ -1162,7 +1162,7 @@
      "kind": "巡回先",
      "fixed": true,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "IPA（情報処理推進機構）",
@@ -1181,7 +1181,7 @@
      "kind": "巡回先",
      "fixed": true,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "JVN（Japan Vulnerability Notes）",
@@ -1201,7 +1201,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "掲載実績から追加（8/28〜10/2の出典）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "国家サイバー統括室",
@@ -1220,7 +1220,7 @@
      "kind": "巡回先",
      "fixed": true,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "MIST（医療機関向けセキュリティ教育支援ポータル）",
@@ -1240,7 +1240,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "Security NEXT",
@@ -1259,7 +1259,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     }
    ]
   },
@@ -1283,7 +1283,7 @@
      "kind": "巡回先",
      "fixed": true,
      "status": "active",
-     "last_used": "2026-12-06",
+     "last_used": "2026-12-07",
      "paths": [
       "kouseikyoku.mhlw.go.jp/kyushu/"
      ]
@@ -1306,7 +1306,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "感染症DXの調査で追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "東京都保健医療局",
@@ -1327,7 +1327,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "中小機構 デジタル化・AI導入補助金",
@@ -1346,7 +1346,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "J-Net21 支援情報ヘッドライン",
@@ -1365,7 +1365,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-04"
+     "last_used": "2026-12-07"
     },
     {
      "name": "北海道厚生局",
@@ -1457,7 +1457,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "地方厚生局を全国分そろえる",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "近畿厚生局",
@@ -1551,7 +1551,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "日本病院会",
@@ -1572,7 +1572,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "サイバーDXの調査で追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "日本医療情報学会（JAMI）",
@@ -1611,7 +1611,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "看護業務効率化先進事例アワード",
@@ -1629,7 +1629,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "全国訪問看護事業協会",
@@ -1647,7 +1647,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "日本訪問看護財団",
@@ -1755,7 +1755,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "日本介護支援専門員協会",
@@ -1859,7 +1859,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "掲載実績から追加（8/28〜10/2の出典）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "日本栄養士会",
@@ -1880,7 +1880,7 @@
      "status": "active",
      "added": "2026-10-16",
      "added_reason": "栄養ページ（MediKoto Nutrition）の新設に合わせて追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "日本栄養治療学会（JSPEN）",
@@ -1900,7 +1900,7 @@
      "status": "active",
      "added": "2026-10-16",
      "added_reason": "栄養ページ（MediKoto Nutrition）の新設に合わせて追加",
-     "last_used": "2026-12-05"
+     "last_used": "2026-12-07"
     },
     {
      "name": "日本病態栄養学会",
@@ -1920,7 +1920,7 @@
      "status": "active",
      "added": "2026-10-16",
      "added_reason": "栄養ページ（MediKoto Nutrition）の新設に合わせて追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "日本摂食嚥下リハビリテーション学会",
@@ -1940,7 +1940,7 @@
      "status": "active",
      "added": "2026-10-16",
      "added_reason": "栄養ページ（MediKoto Nutrition）の新設に合わせて追加",
-     "last_used": "2026-11-29"
+     "last_used": "2026-12-07"
     },
     {
      "name": "都道府県栄養士会（例：東京都栄養士会）",
@@ -1960,7 +1960,7 @@
      "status": "active",
      "added": "2026-10-16",
      "added_reason": "栄養ページ（MediKoto Nutrition）の新設に合わせて追加",
-     "last_used": "2026-10-17"
+     "last_used": "2026-12-07"
     }
    ]
   },
@@ -2045,7 +2045,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "JAMA Network",
@@ -2064,7 +2064,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "Oxford Academic（JAMIA ほか）",
@@ -2084,7 +2084,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "Springer Link",
@@ -2154,7 +2154,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "PR Newswire",
@@ -2272,7 +2272,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "CBnews",
@@ -2291,7 +2291,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "薬事日報",
@@ -2386,7 +2386,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "掲載実績から追加（8/28〜10/2の出典）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "医学書院",
@@ -2465,7 +2465,7 @@
      "status": "active",
      "added": "2026-10-10",
      "added_reason": "サイバーDX「事例と対策」で事例を探すための巡回先として追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "ITmedia（@IT・ITmedia NEWS）",
@@ -2505,7 +2505,7 @@
      "status": "active",
      "added": "2026-10-10",
      "added_reason": "サイバーDX「事例と対策」で事例を探すための巡回先として追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "日本経済新聞",
@@ -2545,7 +2545,7 @@
      "status": "active",
      "added": "2026-10-10",
      "added_reason": "サイバーDX「事例と対策」で事例を探すための巡回先として追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "シン・情報（はてなブログ）",
@@ -2565,7 +2565,7 @@
      "status": "active",
      "added": "2026-10-10",
      "added_reason": "サイバーDX「事例と対策」で事例を探すための巡回先として追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-11-27"
     },
     {
      "name": "SmartScope",
@@ -2585,7 +2585,7 @@
      "status": "active",
      "added": "2026-10-10",
      "added_reason": "サイバーDX「事例と対策」で事例を探すための巡回先として追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "Eatreat（管理栄養士・栄養士の情報サイト）",
@@ -2653,7 +2653,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "Federal Register（米国官報）",
@@ -2734,7 +2734,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "FDA（米国食品医薬品局）",
@@ -2754,7 +2754,7 @@
      "kind": "巡回先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "HHS（米国保健福祉省）",
@@ -2773,7 +2773,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-05"
+     "last_used": "2026-12-07"
     },
     {
      "name": "AHRQ（米国医療研究品質庁）",
@@ -2793,7 +2793,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "NHS England",
@@ -2855,7 +2855,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "掲載実績から追加（8/28〜10/2の出典）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "Australian Digital Health Agency",
@@ -2931,7 +2931,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "AONL（米国看護管理者協会）",
@@ -2952,7 +2952,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "掲載実績から追加（8/28〜10/2の出典）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "AHA（米国病院協会）",
@@ -2970,7 +2970,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "Mayo Clinic News Network",
@@ -2991,7 +2991,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "掲載実績から追加（8/28〜10/2の出典）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "Cleveland Clinic Newsroom",
@@ -3029,7 +3029,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "Becker's Hospital Review",
@@ -3048,7 +3048,7 @@
      "kind": "参照先",
      "fixed": false,
      "status": "active",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "Fierce Healthcare",
@@ -3068,7 +3068,7 @@
      "status": "active",
      "added": "2026-10-02",
      "added_reason": "掲載実績から追加（8/28〜10/2の出典）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "The HIPAA Journal",
@@ -3110,7 +3110,7 @@
      "status": "active",
      "added": "2026-10-16",
      "added_reason": "栄養ページ（MediKoto Nutrition）の新設に合わせて追加",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "Academy of Nutrition and Dietetics（eatrightPRO）",
@@ -3132,7 +3132,7 @@
      "status": "active",
      "added": "2026-10-16",
      "added_reason": "栄養ページ（MediKoto Nutrition）の新設に合わせて追加",
-     "last_used": "2026-12-01"
+     "last_used": "2026-12-07"
     },
     {
      "name": "BDA（British Dietetic Association）",
@@ -3245,7 +3245,7 @@
      "auto": true,
      "added": "2026-10-03",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "pref.kanagawa.jp",
@@ -3268,7 +3268,7 @@
      "auto": true,
      "added": "2026-10-03",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-11-08"
+     "last_used": "2026-12-07"
     },
     {
      "name": "medicalai.m3.com",
@@ -3314,7 +3314,7 @@
      "auto": true,
      "added": "2026-10-05",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "ghkyo.or.jp",
@@ -3405,7 +3405,7 @@
      "auto": true,
      "added": "2026-10-07",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "store.medica.co.jp",
@@ -3470,7 +3470,7 @@
      "auto": true,
      "added": "2026-10-07",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "kaiziren.or.jp",
@@ -3607,7 +3607,7 @@
      "auto": true,
      "added": "2026-10-09",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-03"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jsqsh.jp",
@@ -3738,7 +3738,7 @@
      "auto": true,
      "added": "2026-10-10",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-11-03"
+     "last_used": "2026-12-07"
     },
     {
      "name": "hcit.or.jp",
@@ -3762,7 +3762,7 @@
      "auto": true,
      "added": "2026-10-11",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "ic3.gov",
@@ -3849,7 +3849,7 @@
      "auto": true,
      "added": "2026-10-11",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-11-19"
+     "last_used": "2026-12-07"
     },
     {
      "name": "nursing.jmir.org",
@@ -3872,7 +3872,7 @@
      "auto": true,
      "added": "2026-10-11",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-11-30"
+     "last_used": "2026-12-07"
     },
     {
      "name": "hospital.fujita-hu.ac.jp",
@@ -3917,7 +3917,7 @@
      "auto": true,
      "added": "2026-10-12",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "fukushi.metro.tokyo.lg.jp",
@@ -3960,7 +3960,7 @@
      "auto": true,
      "added": "2026-10-13",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-11-21"
+     "last_used": "2026-12-07"
     },
     {
      "name": "city.kobe.lg.jp",
@@ -3983,7 +3983,7 @@
      "auto": true,
      "added": "2026-10-13",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "mountsinai.org",
@@ -4230,7 +4230,7 @@
      "auto": true,
      "added": "2026-10-16",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-11-24"
+     "last_used": "2026-12-07"
     },
     {
      "name": "care-news.jp",
@@ -4253,7 +4253,7 @@
      "auto": true,
      "added": "2026-10-17",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "ncvc.go.jp",
@@ -4276,7 +4276,7 @@
      "auto": true,
      "added": "2026-10-17",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-10-17"
+     "last_used": "2026-12-07"
     },
     {
      "name": "ph-ayumi.org",
@@ -4386,7 +4386,7 @@
      "auto": true,
      "added": "2026-10-17",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "formative.jmir.org",
@@ -4523,7 +4523,7 @@
      "auto": true,
      "added": "2026-10-19",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "mdpi.com",
@@ -4546,7 +4546,7 @@
      "auto": true,
      "added": "2026-10-19",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-05"
+     "last_used": "2026-12-07"
     },
     {
      "name": "at-link.net",
@@ -4588,7 +4588,7 @@
      "auto": true,
      "added": "2026-10-19",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "toonippo.co.jp",
@@ -4609,7 +4609,7 @@
      "auto": true,
      "added": "2026-10-19",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "medinform.jmir.org",
@@ -4633,7 +4633,7 @@
      "auto": true,
      "added": "2026-10-20",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-04"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jpec.or.jp",
@@ -4699,7 +4699,7 @@
      "auto": true,
      "added": "2026-10-20",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "ja-ces.or.jp",
@@ -4721,7 +4721,7 @@
      "auto": true,
      "added": "2026-10-20",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jamt.or.jp",
@@ -4742,7 +4742,7 @@
      "auto": true,
      "added": "2026-10-20",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "pt-ot-st.net",
@@ -4785,7 +4785,7 @@
      "auto": true,
      "added": "2026-10-20",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jpn-geriat-soc.or.jp",
@@ -4878,7 +4878,7 @@
      "auto": true,
      "added": "2026-10-21",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "epic.com",
@@ -4923,7 +4923,7 @@
      "auto": true,
      "added": "2026-10-21",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-11-30"
+     "last_used": "2026-12-07"
     },
     {
      "name": "hfma.org",
@@ -4947,7 +4947,7 @@
      "auto": true,
      "added": "2026-10-21",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "kashiwakousei.or.jp",
@@ -4969,7 +4969,7 @@
      "auto": true,
      "added": "2026-10-21",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "site.convention.co.jp",
@@ -5034,7 +5034,7 @@
      "auto": true,
      "added": "2026-10-21",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jsrt.or.jp",
@@ -5101,7 +5101,7 @@
      "auto": true,
      "added": "2026-10-22",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-03"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jpn.nec.com",
@@ -5210,7 +5210,7 @@
      "auto": true,
      "added": "2026-10-22",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-11-11"
+     "last_used": "2026-12-07"
     },
     {
      "name": "rakuwa.or.jp",
@@ -5502,7 +5502,7 @@
      "auto": true,
      "added": "2026-10-23",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jsnd.jp",
@@ -5523,7 +5523,7 @@
      "auto": true,
      "added": "2026-10-23",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "famitsu.com",
@@ -5544,7 +5544,7 @@
      "auto": true,
      "added": "2026-10-23",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "koureisha-jutaku.com",
@@ -5592,7 +5592,7 @@
      "auto": true,
      "added": "2026-10-24",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "cap.org",
@@ -5616,7 +5616,7 @@
      "auto": true,
      "added": "2026-10-24",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "japanpt.or.jp",
@@ -5638,7 +5638,7 @@
      "auto": true,
      "added": "2026-10-24",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-05"
+     "last_used": "2026-12-07"
     },
     {
      "name": "pref.hiroshima.lg.jp",
@@ -5702,7 +5702,7 @@
      "auto": true,
      "added": "2026-10-24",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jart.jp",
@@ -5724,7 +5724,7 @@
      "auto": true,
      "added": "2026-10-24",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "zbkeikan.hospital.or.jp",
@@ -5745,7 +5745,7 @@
      "auto": true,
      "added": "2026-10-24",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jaccw.or.jp",
@@ -5768,7 +5768,7 @@
      "auto": true,
      "added": "2026-10-25",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-03"
+     "last_used": "2026-12-07"
     },
     {
      "name": "cancer.jmir.org",
@@ -5813,7 +5813,7 @@
      "auto": true,
      "added": "2026-10-25",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jcls.or.jp",
@@ -5942,7 +5942,7 @@
      "auto": true,
      "added": "2026-10-27",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "j-mk.or.jp",
@@ -5964,7 +5964,7 @@
      "auto": true,
      "added": "2026-10-27",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "meti.go.jp",
@@ -6007,7 +6007,7 @@
      "auto": true,
      "added": "2026-10-27",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "pubs.rsna.org",
@@ -6451,7 +6451,7 @@
      "auto": true,
      "added": "2026-10-30",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-11-30"
+     "last_used": "2026-12-07"
     },
     {
      "name": "fujita-hu.ac.jp",
@@ -6542,7 +6542,7 @@
      "auto": true,
      "added": "2026-10-30",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "nutrition-management.jp",
@@ -6606,7 +6606,7 @@
      "auto": true,
      "added": "2026-10-31",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "news.web.nhk",
@@ -6630,7 +6630,7 @@
      "auto": true,
      "added": "2026-10-31",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "nite.go.jp",
@@ -6785,7 +6785,7 @@
      "auto": true,
      "added": "2026-10-31",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "fna.usda.gov",
@@ -7024,7 +7024,7 @@
      "auto": true,
      "added": "2026-11-02",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jira-net.or.jp",
@@ -7091,7 +7091,7 @@
      "auto": true,
      "added": "2026-11-03",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "rounenkango.com",
@@ -7113,7 +7113,7 @@
      "auto": true,
      "added": "2026-11-03",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-05"
+     "last_used": "2026-12-07"
     },
     {
      "name": "humanfactors.jmir.org",
@@ -7135,7 +7135,7 @@
      "auto": true,
      "added": "2026-11-03",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-11-03"
+     "last_used": "2026-12-07"
     },
     {
      "name": "antiphishing.jp",
@@ -7179,7 +7179,7 @@
      "auto": true,
      "added": "2026-11-03",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-03"
+     "last_used": "2026-12-07"
     },
     {
      "name": "myadlm.org",
@@ -7719,7 +7719,7 @@
      "auto": true,
      "added": "2026-11-08",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "city.osaka.lg.jp",
@@ -7788,7 +7788,7 @@
      "auto": true,
      "added": "2026-11-09",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "pref.gifu.lg.jp",
@@ -7917,7 +7917,7 @@
      "auto": true,
      "added": "2026-11-10",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "pref.saitama.lg.jp",
@@ -7940,7 +7940,7 @@
      "auto": true,
      "added": "2026-11-11",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-05"
+     "last_used": "2026-12-07"
     },
     {
      "name": "keio.ac.jp",
@@ -7962,7 +7962,7 @@
      "auto": true,
      "added": "2026-11-11",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-11-30"
+     "last_used": "2026-12-07"
     },
     {
      "name": "medis.or.jp",
@@ -8076,7 +8076,7 @@
      "auto": true,
      "added": "2026-11-11",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "watch.impress.co.jp",
@@ -8097,7 +8097,7 @@
      "auto": true,
      "added": "2026-11-11",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "shijyukukai.jp",
@@ -8206,7 +8206,7 @@
      "auto": true,
      "added": "2026-11-14",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "tmhp.jp",
@@ -8316,7 +8316,7 @@
      "auto": true,
      "added": "2026-11-14",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-05"
+     "last_used": "2026-12-07"
     },
     {
      "name": "cariso-su.mhlw.go.jp",
@@ -8470,7 +8470,7 @@
      "auto": true,
      "added": "2026-11-15",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "it.impress.co.jp",
@@ -8689,7 +8689,7 @@
      "auto": true,
      "added": "2026-11-20",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "ajmc.com",
@@ -8779,7 +8779,7 @@
      "auto": true,
      "added": "2026-11-20",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-03"
+     "last_used": "2026-12-07"
     },
     {
      "name": "kaigo.pref.yamaguchi.lg.jp",
@@ -8892,7 +8892,7 @@
      "auto": true,
      "added": "2026-11-22",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-05"
+     "last_used": "2026-12-07"
     },
     {
      "name": "pharm.or.jp",
@@ -8913,7 +8913,7 @@
      "auto": true,
      "added": "2026-11-22",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-03"
+     "last_used": "2026-12-07"
     },
     {
      "name": "okayama-u.ac.jp",
@@ -8958,7 +8958,7 @@
      "auto": true,
      "added": "2026-11-23",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jacra.umin.jp",
@@ -9045,7 +9045,7 @@
      "auto": true,
      "added": "2026-11-24",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "medical-jpn.jp",
@@ -9070,7 +9070,7 @@
      "auto": true,
      "added": "2026-11-25",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "atmarkit.itmedia.co.jp",
@@ -9223,7 +9223,7 @@
      "auto": true,
      "added": "2026-11-26",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "chibanishi-hp.or.jp",
@@ -9246,7 +9246,7 @@
      "auto": true,
      "added": "2026-11-26",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "news.mynavi.jp",
@@ -9340,7 +9340,7 @@
      "auto": true,
      "added": "2026-11-28",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "media.shaho.co.jp",
@@ -9427,7 +9427,7 @@
      "auto": true,
      "added": "2026-11-28",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "h.u-tokyo.ac.jp",
@@ -9449,7 +9449,7 @@
      "auto": true,
      "added": "2026-11-29",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-05"
+     "last_used": "2026-12-07"
     },
     {
      "name": "t.kyoto-u.ac.jp",
@@ -9580,7 +9580,7 @@
      "auto": true,
      "added": "2026-12-01",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "mof.go.jp",
@@ -9668,7 +9668,7 @@
      "auto": true,
      "added": "2026-12-04",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "jsite.mhlw.go.jp",
@@ -9735,7 +9735,7 @@
      "auto": true,
      "added": "2026-12-05",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "drupal.org",
@@ -9756,7 +9756,7 @@
      "auto": true,
      "added": "2026-12-05",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "corp.zozo.com",
@@ -9778,7 +9778,7 @@
      "auto": true,
      "added": "2026-12-05",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-01"
     },
     {
      "name": "akiba-pc.watch.impress.co.jp",
@@ -9799,7 +9799,7 @@
      "auto": true,
      "added": "2026-12-05",
      "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
-     "last_used": "2026-12-06"
+     "last_used": "2026-12-07"
     },
     {
      "name": "medicaid.gov",
@@ -9888,6 +9888,48 @@
      "added": "2026-12-06",
      "added_reason": "自動追加（出典に載せたURLの発信元）",
      "last_used": "2026-12-06"
+    },
+    {
+     "name": "incident-radar.com",
+     "url": "https://incident-radar.com/",
+     "label": "報道",
+     "what": "事例を探すときに見た報道・まとめとして自動で追加しました（内容は週1回の見直しで書き足します）",
+     "freq": "随時",
+     "pages": [
+      "cyb"
+     ],
+     "domains": [
+      "incident-radar.com"
+     ],
+     "note": "",
+     "kind": "巡回先",
+     "fixed": false,
+     "status": "active",
+     "auto": true,
+     "added": "2026-12-07",
+     "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
+     "last_used": "2026-12-07"
+    },
+    {
+     "name": "infomation-sytem-security.hatenablog.com",
+     "url": "https://infomation-sytem-security.hatenablog.com/",
+     "label": "報道",
+     "what": "事例を探すときに見た報道・まとめとして自動で追加しました（内容は週1回の見直しで書き足します）",
+     "freq": "随時",
+     "pages": [
+      "cyb"
+     ],
+     "domains": [
+      "infomation-sytem-security.hatenablog.com"
+     ],
+     "note": "",
+     "kind": "巡回先",
+     "fixed": false,
+     "status": "active",
+     "auto": true,
+     "added": "2026-12-07",
+     "added_reason": "自動追加（事例一覧の出典に使った報道・まとめ）",
+     "last_used": "2026-12-07"
     }
    ]
   },
@@ -12735,6 +12777,18 @@
    "action": "追加",
    "name": "asha.org",
    "reason": "自動追加（出典に載せたURLの発信元）"
+  },
+  {
+   "date": "2026-12-07",
+   "action": "追加",
+   "name": "incident-radar.com",
+   "reason": "自動追加（事例一覧の出典に使った報道・まとめ）"
+  },
+  {
+   "date": "2026-12-07",
+   "action": "追加",
+   "name": "infomation-sytem-security.hatenablog.com",
+   "reason": "自動追加（事例一覧の出典に使った報道・まとめ）"
   }
  ],
  "baseline_note": "2026-10-02 公開時点で出典に載っていた発信元とURL数。ここから2件以上増えた発信元だけを自動追加する",

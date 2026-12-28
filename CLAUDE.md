@@ -41,3 +41,16 @@ GitHub Pagesのデプロイが走るようにしている。ただし、これ�
 - 手で直したときは、公開（commit／Artifact publish）の直前に
   `python3 tools/medikoto_stamp.py index.html news.html ...` を通す（最初の1か所＝日付行だけ書き換える）。
 - `tools/medikoto_portal_check.py` は index.html を1か所でも直した場合、自動で作成日時を今に進める。
+
+## 「政策・予算の基本資料」の面は控えで守る（2026-12-28）
+
+ポータル（index.html）の「政策・予算の基本資料」の面（`<!-- mk-yosan:start -->`〜`<!-- mk-yosan:end -->`）は、
+2026-12-26（令和9年度予算案の閣議決定）と 2026-12-28（医療団体の要望を概算要求の前・あとに分けて追加）に、
+公開サイトの index.html を直接直した。作成側の正本スクリプトには古い内容が残っている。
+
+- 面の中身の控えは `tools/yosan_face.html`。`tools/fix_sitenav.py` が毎朝 `tools/medikoto_yosan_keep.py` を呼び、
+  面が無い／版の印が無い／版が控えより古いときは、控えで元に戻す。
+- 版の印は面の先頭の `<!-- mk-yosan-rev:YYYYMMDD.N -->`。**面を直したら、この数字を必ず上げる**
+  （上げると、次の公開で控えが新しい内容に更新される。上げないと控えは古いままになる）。
+- `tools/medikoto_yosan_keep.py`・`tools/yosan_face.html`・`fix_sitenav.py` の中の呼び出しは消さない。
+- 要望は、団体が公表している要望書の本文で確認したものだけを載せる（報道でしか確認できないものは表に入れない）。

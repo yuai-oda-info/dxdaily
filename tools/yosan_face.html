@@ -1,0 +1,362 @@
+<!-- mk-yosan:start --><!-- mk-yosan-rev:20261228.2 -->
+<style id="yosan-css">/* 政策・予算の基本資料（2026-12-22）。色は面の中だけで決める */
+#seisaku{margin:2.6rem 0 1.2rem;--yz-now:#C24141;--yz-line:var(--navy,#163672);--yz-card:var(--paper,#fff)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #seisaku{--yz-now:#F19B8E}}
+:root[data-theme="dark"] #seisaku{--yz-now:#F19B8E}
+#seisaku .pol{margin:0;font-size:inherit;line-height:1.7}
+#seisaku .yz-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;padding:.55rem 0;border-top:1px solid var(--rule)}
+#seisaku .yz-row:first-child{border-top:0}
+#seisaku .yz-ttl{font-weight:700;font-size:.95rem;flex:1 1 20rem;color:var(--ink)}
+#seisaku .yz-ttl small,#seisaku .yz-sub small{font-weight:500;color:var(--sub);font-size:.82rem}
+#seisaku .yz-btns{display:flex;flex-wrap:wrap;gap:.35rem}
+#seisaku a.yz-btn{display:inline-block;font-size:.78rem;font-weight:700;color:#fff;text-decoration:none;border-radius:.35rem;padding:.18rem .7rem;line-height:1.7}
+#seisaku a.yz-btn.gold{background:#9A6C14}#seisaku a.yz-btn.blue{background:#2E6FB7}
+#seisaku a.yz-btn:hover{opacity:.85}
+#seisaku .yz-sub{font-weight:700;font-size:.95rem;margin:1.5rem 0 .1rem;padding-top:.7rem;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem .8rem}
+#seisaku .yz-asof{font-size:.78rem;color:var(--mut);font-weight:400}
+#seisaku .yz-lead{font-size:.8rem;color:var(--sub);margin:.1rem 0 .6rem}
+#seisaku ol.yz-flow{list-style:none;margin:.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:0}
+#seisaku .yz-flow li{position:relative;padding:1.5rem .45rem .2rem;min-width:0;margin:0}
+#seisaku .yz-flow li::before{content:"";position:absolute;top:.55rem;left:0;right:0;height:2px;background:var(--rule)}
+#seisaku .yz-flow li.done::before{background:var(--yz-line)}
+#seisaku .yz-flow li.now::before{background:linear-gradient(90deg,var(--yz-line) 50%,var(--rule) 50%)}
+#seisaku .yz-flow li::after{content:"";position:absolute;top:.2rem;left:50%;width:.8rem;height:.8rem;margin-left:-.4rem;border-radius:50%;background:var(--yz-card);border:2px solid var(--mut);box-sizing:border-box}
+#seisaku .yz-flow li.done::after{background:var(--yz-line);border-color:var(--yz-line)}
+#seisaku .yz-flow li.now::after{background:var(--yz-now);border-color:var(--yz-now);box-shadow:0 0 0 4px rgba(194,65,65,.18)}
+#seisaku .yz-when{display:block;text-align:center;font-size:.74rem;color:var(--mut);font-weight:700}
+#seisaku .yz-step{display:block;text-align:center;font-weight:700;font-size:.9rem;line-height:1.4;margin:.1rem 0 .15rem}
+#seisaku .yz-what{display:block;text-align:center;font-size:.74rem;color:var(--sub);line-height:1.5}
+#seisaku .yz-here{display:block;text-align:center;font-size:.7rem;font-weight:700;color:#fff;background:#C24141;border-radius:999px;padding:0 .5rem;margin:.3rem auto 0;width:max-content}
+#seisaku .yz-docs{display:flex;flex-direction:column;align-items:center;gap:.25rem;margin-top:.45rem}
+#seisaku .yz-docs a{font-size:.72rem;font-weight:700;color:var(--yz-line);text-decoration:none;border:1px solid var(--yz-line);border-radius:.3rem;padding:.05rem .45rem;line-height:1.6;text-align:center;background:var(--yz-card)}
+#seisaku .yz-docs a.yz-jump{background:#163672;border-color:#163672;color:#fff}
+#seisaku .yz-docs a:hover{opacity:.8}
+#seisaku .yz-wait{font-size:.7rem;color:var(--mut);text-align:center;line-height:1.5}
+#seisaku .yz-flow li.todo .yz-step{color:var(--sub)}
+#seisaku .yz-note{font-size:.76rem;color:var(--mut);margin:.8rem 0 0;line-height:1.7}
+#seisaku details.yz-fold{margin:.5rem 0 0}
+#seisaku details.yz-fold>summary{list-style:none;cursor:pointer;display:inline-block;font-size:.82rem;font-weight:700;color:var(--yz-line);border:1px solid var(--yz-line);border-radius:.3rem;padding:.25rem .9rem;background:var(--yz-card)}
+#seisaku details.yz-fold>summary::-webkit-details-marker{display:none}
+#seisaku details.yz-fold>summary:hover{opacity:.8}
+#seisaku details.yz-fold .yz-close{display:none}
+#seisaku details.yz-fold[open]>summary .yz-open{display:none}
+#seisaku details.yz-fold[open]>summary .yz-close{display:inline}
+#seisaku details.yz-fold[open]>summary{margin-bottom:.4rem}
+#seisaku .yz-count{display:flex;flex-wrap:wrap;gap:.4rem .6rem;align-items:center;font-size:.84rem;margin:.2rem 0}
+#seisaku .yz-count span{border:1px solid var(--rule);border-radius:.4rem;padding:.15rem .7rem;background:var(--yz-card)}
+#seisaku .yz-count b{font-size:1.15rem;margin:0 .1rem}
+#seisaku .yz-count .c1{border-color:var(--teal)}#seisaku .yz-count .c2{border-color:var(--yz-line)}#seisaku .yz-count .c3{color:var(--sub)}
+#seisaku .yz-grp{font-size:.8rem;font-weight:700;color:#fff;background:#163672;display:inline-block;border-radius:.3rem;padding:.05rem .6rem;margin:.9rem 0 .35rem}
+#seisaku .yz-grp.byo{background:#0B7F74}#seisaku .yz-grp.kuni{background:#4A5A66}
+#seisaku .yz-scroll{overflow-x:visible}
+#seisaku table.yz-t{min-width:0;width:100%;border-collapse:collapse;font-size:.84rem;background:var(--yz-card);margin:0}
+#seisaku .yz-t th{font-size:.74rem;color:var(--sub);text-align:left;font-weight:700;padding:.35rem .6rem;border:0;border-bottom:2px solid var(--ink);white-space:nowrap;background:transparent}
+#seisaku .yz-t td{padding:.5rem .6rem;border:0;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.55}
+#seisaku .yz-t .nm{font-weight:700;width:27%}
+#seisaku .yz-t .amt{width:17%;white-space:nowrap}
+#seisaku .yz-t .amt b{font-size:1rem}
+#seisaku .yz-bar{display:block;height:5px;border-radius:3px;background:#2E6FB7;margin-top:.25rem;min-width:3px}
+#seisaku .yz-t .who{width:17%}
+#seisaku .yz-t strong,#seisaku .yz-lead b,#seisaku .yz-list b{display:inline}
+#seisaku .yz-t strong{color:var(--yz-line);font-weight:700}
+#seisaku .yz-tag{display:inline-block;font-size:.68rem;font-weight:700;border-radius:.3rem;padding:0 .4rem;margin:.2rem .2rem 0 0;line-height:1.6}
+#seisaku .yz-mof{color:var(--yz-now);border:1px solid var(--yz-now);background:var(--yz-card)}
+#seisaku .yz-k .nm{width:22%}
+#seisaku table.yz-s{table-layout:fixed}
+#seisaku .yz-s .nm{width:24%}#seisaku .yz-s .kd{width:9%;white-space:nowrap;color:var(--sub);font-size:.78rem}#seisaku .yz-s .pt{width:24%;font-weight:700}
+#seisaku ul.yz-list{margin:.4rem 0 0;padding-left:1.2rem;font-size:.86rem;line-height:1.75}
+#seisaku .yz-list li{margin:.15rem 0}
+#seisaku .yz-list a,#seisaku .yz-src a{color:var(--yz-line)}
+#seisaku .yz-h4{font-size:.86rem;font-weight:700;margin:1rem 0 .2rem}
+#seisaku .yz-src{font-size:.8rem;margin:.7rem 0 0;line-height:1.8}
+@media (max-width:820px){
+#seisaku ol.yz-flow{grid-template-columns:1fr}
+#seisaku .yz-flow li{padding:.1rem 0 .9rem 1.7rem}
+#seisaku .yz-flow li::before{top:0;bottom:0;left:.4rem;right:auto;width:2px;height:auto}
+#seisaku .yz-flow li.now::before{background:linear-gradient(180deg,var(--yz-line) 30%,var(--rule) 30%)}
+#seisaku .yz-flow li::after{top:.4rem;left:.4rem}
+#seisaku .yz-when,#seisaku .yz-step,#seisaku .yz-what{text-align:left}
+#seisaku .yz-when{display:inline;margin-right:.5rem}
+#seisaku .yz-step{display:inline}
+#seisaku .yz-here{display:inline-block;margin:0 0 0 .5rem}
+#seisaku .yz-docs{flex-direction:row;flex-wrap:wrap;align-items:flex-start}
+#seisaku table.yz-t,#seisaku .yz-t tbody{display:block;min-width:0;width:auto}
+#seisaku table.yz-s{table-layout:auto}
+#seisaku .yz-t thead{display:none}
+#seisaku .yz-t tr{display:block;border-bottom:1px solid var(--rule);padding:.5rem .6rem}
+#seisaku .yz-t td{display:block;border:0;padding:.1rem 0;width:auto!important}
+#seisaku .yz-t .who::before{content:"対象：";color:var(--mut);font-size:.74rem}
+#seisaku .yz-s .kd{display:inline-block!important;border:1px solid var(--rule)!important;border-radius:.3rem;padding:0 .4rem!important;margin:.15rem 0}
+#seisaku .yz-bar{max-width:60%}
+}
+#seisaku a.yz-btn.navy{background:#163672}
+#seisaku .yz-art{margin:1.2rem 0 0;padding:1rem 1.1rem 1.1rem;background:var(--yz-card);border:1px solid var(--rule);border-top:3px solid var(--yz-line)}
+#seisaku .yz-art .yz-kick{font-size:.76rem;color:var(--mut);font-weight:700;margin:0}
+#seisaku .yz-art h3{font-size:1.25rem;line-height:1.45;margin:.2rem 0 .5rem;font-weight:800}
+#seisaku .yz-art p{font-size:.9rem;line-height:1.8;margin:0 0 .5rem}
+#seisaku .yz-figs{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:.7rem 0}
+#seisaku .yz-fig{padding:.6rem .7rem;border-left:1px solid var(--rule);min-width:0}
+#seisaku .yz-fig:first-child{border-left:0;padding-left:0}
+#seisaku .yz-fig .l{display:block;font-size:.74rem;color:var(--sub);line-height:1.45;min-height:2.9em}
+#seisaku .yz-fig .v{display:block;font-size:1.55rem;font-weight:800;line-height:1.2;color:var(--yz-line);white-space:nowrap}
+#seisaku .yz-fig .v small{font-size:.8rem}
+#seisaku .yz-fig .d{display:block;font-size:.74rem;line-height:1.5}
+#seisaku .yz-up{color:var(--yz-now);font-weight:700}
+#seisaku .yz-dn{color:#2E6FB7;font-weight:700}
+#seisaku .yz-same{color:var(--sub)}
+#seisaku .yz-imp{border-top:2px solid var(--teal);margin-top:.7rem;padding-top:.4rem}
+#seisaku .yz-imp b.h{color:var(--teal);font-size:.86rem}
+#seisaku .yz-c .nm{width:36%}
+#seisaku .yz-c .amt{width:15%}
+#seisaku .yz-c .df{width:14%;white-space:nowrap}
+#seisaku .yz-c tr.tot td{border-top:2px solid var(--ink);font-weight:700}
+#seisaku .yz-pair{display:block}
+#seisaku .yz-pair i{display:block;height:6px;border-radius:3px;margin:3px 0;min-width:2px}
+#seisaku .yz-pair i.r{background:#9FB3C4}#seisaku .yz-pair i.g{background:#163672}
+#seisaku .yz-lg{font-size:.74rem;color:var(--sub);margin:.4rem 0 0}
+#seisaku .yz-lg i{display:inline-block;width:1.3rem;height:6px;border-radius:3px;vertical-align:middle;margin:0 .3rem 0 .8rem}
+#seisaku .yz-lg i:first-child{margin-left:0}
+#seisaku .yz-g .nm{width:22%}#seisaku .yz-g .amt{width:13%}#seisaku .yz-g .gv{width:17%}#seisaku .yz-g .who{width:15%}
+#seisaku .yz-g .gv b{font-size:1rem}
+#seisaku .yz-g .gv small{display:block;font-size:.72rem;line-height:1.45;color:var(--sub)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #seisaku .yz-pair i.g{background:#8FB7F4}:root:not([data-theme="light"]) #seisaku a.yz-btn.navy{background:#2B4F8F}:root:not([data-theme="light"]) #seisaku .yz-dn{color:#8FB7F4}}
+:root[data-theme="dark"] #seisaku .yz-pair i.g{background:#8FB7F4}:root[data-theme="dark"] #seisaku a.yz-btn.navy{background:#2B4F8F}:root[data-theme="dark"] #seisaku .yz-dn{color:#8FB7F4}
+@media (max-width:820px){
+#seisaku .yz-figs{grid-template-columns:1fr 1fr}
+#seisaku .yz-fig:nth-child(3){border-left:0;padding-left:0}
+#seisaku .yz-fig:nth-child(n+3){border-top:1px solid var(--rule)}
+#seisaku .yz-art h3{font-size:1.08rem}
+#seisaku .yz-g .amt::before{content:"要求：";color:var(--mut);font-size:.74rem}
+#seisaku .yz-g .gv::before,#seisaku .yz-c .gvc::before{content:"政府案：";color:var(--mut);font-size:.74rem}
+#seisaku .yz-c .rq::before{content:"要求：";color:var(--mut);font-size:.74rem}
+#seisaku .yz-g .gv small{display:inline;margin-left:.4rem}
+#seisaku .yz-pair{max-width:70%}
+}
+#seisaku a.yz-btn.green{background:#0B7F74}
+#seisaku .pol a.yz-in::after{content:" ↓"!important}
+#seisaku .yz-3 .nm{width:17%}
+#seisaku .yz-3 td{width:27.6%}
+#seisaku .yz-3 th.d,#seisaku .yz-3 th.m,#seisaku .yz-3 th.g{color:#fff;padding:.3rem .6rem;border-bottom:0}
+#seisaku .yz-3 th.d{background:#0B7F74}#seisaku .yz-3 th.m{background:#C24141}#seisaku .yz-3 th.g{background:#163672}
+#seisaku .yz-y .nm{width:24%}
+#seisaku .yz-y .nr{width:28%;color:var(--sub);font-size:.8rem}
+#seisaku .yz-org{color:#0B7F74;border:1px solid #0B7F74;background:var(--yz-card)}
+@media (max-width:820px){
+#seisaku .yz-3 td:nth-child(2)::before{content:"医療団体：";color:#0B7F74;font-weight:700;font-size:.74rem}
+#seisaku .yz-3 td:nth-child(3)::before{content:"財政審の建議：";color:var(--yz-now);font-weight:700;font-size:.74rem}
+#seisaku .yz-3 td:nth-child(4)::before{content:"政府案：";color:var(--yz-line);font-weight:700;font-size:.74rem}
+#seisaku .yz-y .nr::before{content:"政府案で近い項目：";color:var(--mut);font-size:.74rem}
+}
+#seisaku .yz-a .dt{width:9%;white-space:nowrap;font-weight:700}
+#seisaku .yz-a .og{width:17%}
+#seisaku .yz-a .lk{width:17%;font-size:.8rem}
+#seisaku .yz-a ul{margin:.1rem 0 0;padding-left:1.1rem}
+#seisaku .yz-a li{margin:.1rem 0;line-height:1.6}
+#seisaku .yz-ybg{margin:1.2rem 0 .2rem;padding:.35rem .7rem;border-left:5px solid #0B7F74;background:var(--yz-card);font-weight:800;font-size:1rem;scroll-margin-top:5rem}
+#seisaku .yz-ybg small{font-weight:400;color:var(--sub);font-size:.8rem;margin-left:.5rem}
+</style>
+<section class="men" id="seisaku" data-stage="2" data-asof="2026年12月26日">
+<header class="menhead"><span class="menno">政策</span><h2>政策・予算の基本資料</h2><span class="menk">国の方針・予算の資料と、医療DX関係の補助金・項目</span></header>
+<p class="pol polrows"><span class="yz-row"><span class="yz-ttl">医療情報化推進方針 <small>（9/30公布・10/1適用）</small></span><span class="yz-btns"><a class="yz-btn gold" href="https://www.mhlw.go.jp/content/12600000/001754267.pdf" target="_blank" rel="noopener">概要</a><a class="yz-btn gold" href="https://www.mhlw.go.jp/content/12600000/001756943.pdf" target="_blank" rel="noopener">本文</a><a class="yz-btn gold" href="https://www.mhlw.go.jp/content/12600000/001754244.pdf" target="_blank" rel="noopener">全体像</a></span></span><span class="yz-row"><span class="yz-ttl">医療団体の要望（概算要求の前） <small>（四病院団体協議会 5/21・日本医師会 7月）</small></span><span class="yz-btns"><a class="yz-btn green" href="https://www.med.or.jp/dl-med/teireikaiken/20260722_22.pdf" target="_blank" rel="noopener">日本医師会</a><a class="yz-btn green" href="https://ajhc.or.jp/siryo/20260521yobo.pdf" target="_blank" rel="noopener">四病院団体協議会</a><a class="yz-btn green yz-in" href="#yobo-mae">まとめ</a></span></span><span class="yz-row"><span class="yz-ttl">令和9年度 予算概算要求 <small>（医療DXの推進 934億円＋事項要求）</small></span><span class="yz-btns"><a class="yz-btn blue" href="https://www.mhlw.go.jp/wp/yosan/yosan/27syokan/dl/gaiyo-15-2.pdf" target="_blank" rel="noopener">概要</a><a class="yz-btn blue" href="https://www.mhlw.go.jp/content/12602000/001753780.pdf" target="_blank" rel="noopener">主要事項</a></span></span><span class="yz-row"><span class="yz-ttl">医療団体の要望（概算要求のあと） <small>（四病院団体協議会 11/2・日本医師会 12/15・三師会 12/25）</small></span><span class="yz-btns"><a class="yz-btn green" href="https://www.hospital.or.jp/site/news/file/1793587248.pdf" target="_blank" rel="noopener">四病院団体協議会</a><a class="yz-btn green" href="https://www.med.or.jp/dl-med/teireikaiken/20261216_1.pdf" target="_blank" rel="noopener">日本医師会</a><a class="yz-btn green" href="https://www.med.or.jp/dl-med/teireikaiken/20261225.pdf" target="_blank" rel="noopener">三師会</a><a class="yz-btn green yz-in" href="#yobo-after">まとめ</a></span></span><span class="yz-row"><span class="yz-ttl">令和9年度 予算案（政府案） <small>（12/25閣議決定・医療DXの推進 935億円）</small></span><span class="yz-btns"><a class="yz-btn navy" href="https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/dl/gaiyo-13-02.pdf" target="_blank" rel="noopener">医療DXの推進</a><a class="yz-btn navy" href="https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/dl/01-01.pdf" target="_blank" rel="noopener">予算案の概要</a><a class="yz-btn navy" href="https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/gaiyou.html" target="_blank" rel="noopener">各部局の予算案</a></span></span></p>
+<article class="yz-art" id="yosan-an">
+<p class="yz-kick">2026年12月25日 閣議決定 ／ 国の医療DX</p>
+<h3>令和9年度予算案を閣議決定　医療DXは935億円、総額はほぼ要求どおり・中身は組み替え</h3>
+<p>政府は12月25日、令和9年度予算案を閣議決定しました。一般会計の総額は151兆6,587億円、社会保障関係費は41兆4,682億円で、初めて40兆円を超えました。</p>
+<p>厚生労働省の「医療DXの推進」は935億円（うち「強く豊かな日本」投資枠930億円）です。概算要求の934億円＋事項要求とほぼ同じ額ですが、内訳は大きく動きました。認証電子カルテの普及支援等は、約604億円の要求が約331億円になりました。金額を示さない事項要求だった大病院向けクラウドネイティブ型システムの開発支援には、約196億円が付きました。外部接続点の点検・適正化（サイバーセキュリティ）は、約132億円から約231億円に増えています。</p>
+<div class="yz-figs">
+<span class="yz-fig"><span class="l">医療DXの推進（合計）</span><span class="v">935<small>億円</small></span><span class="d yz-same">要求 934億円＋事項要求</span></span>
+<span class="yz-fig"><span class="l">認証電子カルテの普及支援等</span><span class="v">約331<small>億円</small></span><span class="d yz-dn">▼ 要求 約604億円</span></span>
+<span class="yz-fig"><span class="l">大病院向けクラウドネイティブ型の開発支援</span><span class="v">約196<small>億円</small></span><span class="d yz-up">事項要求 → 金額が付いた</span></span>
+<span class="yz-fig"><span class="l">外部接続点の点検・適正化</span><span class="v">約231<small>億円</small></span><span class="d yz-up">▲ 要求 約132億円</span></span>
+</div>
+<p>同じ日に令和8年度第2次補正予算案も閣議決定されました。厚生労働省の資料では、医療機関におけるサイバーセキュリティ確保事業に令和8年度補正予算額68億円が示されています。介護では、令和9年度介護報酬改定が2年度平均でプラス3.71％とされました。</p>
+<div class="yz-imp"><b class="h">現場への示唆</b>
+<ul class="yz-list">
+<li>予算案は、国会で成立して初めて使えます。補助金の対象・補助率・申請時期は、成立後に出る交付要綱・公募要領で決まります。いまの金額は国全体の枠です。</li>
+<li>電子カルテの更新時期が令和9〜10年度にかかる医療機関は、認証製品・パッケージ版のどちらの支援に当たるかを、ベンダーに確認し始める時期です。</li>
+</ul></div>
+<p class="yz-src">出典：厚生労働省 <a href="https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/dl/gaiyo-13-02.pdf" target="_blank" rel="noopener">医療DXの推進（令和9年度予算案における主な事項） ↗</a>　／　<a href="https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/dl/01-01.pdf" target="_blank" rel="noopener">令和9年度厚生労働省予算案の概要 ↗</a>　／　総額・社会保障関係費・介護報酬改定率は12月25日の各報道</p>
+</article>
+
+<h3 class="yz-sub" id="yosan-flow">国の予算編成の流れ <small>（医療DX関係・令和9年度）</small><span class="yz-asof">2026年12月26日時点</span></h3>
+<ol class="yz-flow">
+<li class="done"><span class="yz-when">8月末</span><span class="yz-step">概算要求</span><span class="yz-what">各省庁が必要な予算を要求</span><span class="yz-docs"><a href="https://www.mhlw.go.jp/wp/yosan/yosan/27syokan/dl/gaiyo-15-2.pdf" target="_blank" rel="noopener">医療DXの推進 概要 ↗</a><a href="https://www.mhlw.go.jp/content/12602000/001753780.pdf" target="_blank" rel="noopener">主要事項 ↗</a><a class="yz-jump" href="#gaisan-items">項目の一覧を見る ↓</a><a class="yz-jump" href="#yobo-mae">医療団体の要望（前）を見る ↓</a></span></li>
+<li class="done"><span class="yz-when">9〜12月</span><span class="yz-step">予算査定</span><span class="yz-what">財務省が要求内容を精査・調整</span><span class="yz-docs"><a href="https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20261120/01.pdf" target="_blank" rel="noopener">財政審 建議本文 ↗</a><a href="https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20261120/04.pdf#page=42" target="_blank" rel="noopener">電子カルテの資料 ↗</a><a class="yz-jump" href="#kengi-dx">建議のまとめを見る ↓</a><a class="yz-jump" href="#yobo-after">医療団体の要望（あと）を見る ↓</a></span></li>
+<li class="now"><span class="yz-when">12月25日</span><span class="yz-step">政府予算案の閣議決定</span><span class="yz-what">政府として予算案を決定</span><span class="yz-here">今ここ</span><span class="yz-docs"><a href="https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/dl/gaiyo-13-02.pdf" target="_blank" rel="noopener">医療DXの推進 政府案 ↗</a><a href="https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/dl/01-01.pdf" target="_blank" rel="noopener">予算案の概要 ↗</a><a href="https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/gaiyou.html" target="_blank" rel="noopener">各部局の予算案 ↗</a><a class="yz-jump" href="#gaisan-items">要求と政府案を見比べる ↓</a></span></li>
+<li class="todo"><span class="yz-when">翌年1月頃</span><span class="yz-step">国会提出</span><span class="yz-what">予算案を国会に提出</span></li>
+<li class="todo"><span class="yz-when">2〜3月</span><span class="yz-step">国会審議</span><span class="yz-what">衆議院・参議院で審議</span></li>
+<li class="todo"><span class="yz-when">3月末頃</span><span class="yz-step">予算成立</span><span class="yz-what">予算が正式に確定（原則）</span></li>
+<li class="todo"><span class="yz-when">4月以降</span><span class="yz-step">予算執行</span><span class="yz-what">各事業を実施</span></li>
+</ol>
+<p class="yz-note">時期は例年の目安です。成立が4月にずれ込み、暫定予算でつなぐ年もあります（令和8年度予算は4月7日成立）。</p>
+<h3 class="yz-sub" id="gaisan-items">医療DX関係の金額：概算要求 → 政府案 <span class="yz-asof">政府案は2026年12月25日 閣議決定</span></h3>
+<p class="yz-lead">厚生労働省の「医療DXの推進」と、保険局の診療報酬改定DXについて、概算要求（8月）と政府案（12月25日閣議決定）の金額を並べました。<b>政府案は国会で成立する前の金額です。</b></p>
+<table class="yz-t yz-c"><thead><tr><th>柱</th><th>概算要求（8月）</th><th>政府案（12月）</th><th>増減</th><th>見比べ</th></tr></thead><tbody>
+<tr><td class="nm">認証電子カルテ（クラウドネイティブ型）の認証制度の創設・普及支援等</td><td class="amt rq">約604億円</td><td class="amt gvc"><b>約331億円</b></td><td class="df"><span class="yz-dn">▼ 約273億円</span></td><td><span class="yz-pair"><i class="r" style="width:100%"></i><i class="g" style="width:54.8%"></i></span></td></tr>
+<tr><td class="nm">大病院向けクラウドネイティブ型システムの開発支援</td><td class="amt rq">事項要求</td><td class="amt gvc"><b>約196億円</b></td><td class="df"><span class="yz-up">金額が付いた</span></td><td><span class="yz-pair"><i class="r" style="width:0%"></i><i class="g" style="width:32.5%"></i></span></td></tr>
+<tr><td class="nm">医療機関における外部接続点の点検・適正化</td><td class="amt rq">約132億円</td><td class="amt gvc"><b>約231億円</b></td><td class="df"><span class="yz-up">▲ 約99億円</span></td><td><span class="yz-pair"><i class="r" style="width:21.9%"></i><i class="g" style="width:38.2%"></i></span></td></tr>
+<tr><td class="nm">サイバーセキュリティ人材活用推進・育成</td><td class="amt rq">約5億円</td><td class="amt gvc"><b>約5億円</b></td><td class="df"><span class="yz-same">ほぼ同じ</span></td><td><span class="yz-pair"><i class="r" style="width:0.8%"></i><i class="g" style="width:0.8%"></i></span></td></tr>
+<tr><td class="nm">全国的な電子カルテデータ連携の推進</td><td class="amt rq">約128億円</td><td class="amt gvc"><b>約109億円</b></td><td class="df"><span class="yz-dn">▼ 約19億円</span></td><td><span class="yz-pair"><i class="r" style="width:21.2%"></i><i class="g" style="width:18%"></i></span></td></tr>
+<tr><td class="nm">医療等データ利活用基盤の構築の加速化</td><td class="amt rq">約65億円</td><td class="amt gvc"><b>約63億円</b></td><td class="df"><span class="yz-dn">▼ 約2億円</span></td><td><span class="yz-pair"><i class="r" style="width:10.8%"></i><i class="g" style="width:10.4%"></i></span></td></tr>
+<tr class="tot"><td class="nm">医療DXの推進　合計</td><td class="amt rq">934億円＋事項要求</td><td class="amt gvc"><b>935億円</b></td><td class="df"><span class="yz-same">投資枠 928→930億円</span></td><td></td></tr>
+</tbody></table>
+<p class="yz-lg"><i style="background:#9FB3C4"></i>概算要求<i class="g" style="background:#163672"></i>政府案</p>
+
+<p class="yz-count"><span><b>18</b>項目のうち</span><span class="c1">病院が対象の補助金 <b>6</b></span><span class="c2">病院以外が対象の補助金 <b>5</b></span><span class="c3">補助金ではないもの <b>7</b></span></p>
+<details class="yz-fold" id="gaisan-fold"><summary><span class="yz-open">18項目の一覧（要求と政府案）を開く ＋</span><span class="yz-close">18項目の一覧（要求と政府案）を閉じる −</span></summary>
+<span class="yz-grp byo">病院が対象の補助金（6項目）</span>
+<table class="yz-t yz-g"><thead><tr><th>項目</th><th>要求額</th><th>政府案</th><th>対象</th><th>補助の内容</th></tr></thead><tbody>
+<tr><td class="nm">クラウドネイティブ型電子カルテの普及<br><span class="yz-tag yz-mof">財務省の指摘あり</span></td><td class="amt"><b>336億円</b><span class="yz-bar" style="width:100%"></span></td><td class="gv"><b>329億円</b><small><span class="yz-dn">▼ 7億円</span>　医療情報共有ツールの開発32億円を含む</small></td><td class="who">医療機関・ベンダー</td><td>導入経費の<strong>1/2</strong>（上限あり）。オンプレミス型からのデータ移行費用も<strong>1/2</strong>。</td></tr>
+<tr><td class="nm">マイナ保険証利用の環境整備</td><td class="amt"><b>281億円</b><span class="yz-bar" style="width:84%"></span></td><td class="gv"><b>198億円</b><small><span class="yz-dn">▼ 83億円</span></small></td><td class="who">医療機関・薬局</td><td>新しい顔認証付きカードリーダーの導入支援、オンライン資格確認の改修。補助率は資料に記載なし。</td></tr>
+<tr><td class="nm">サイバーセキュリティ確保事業</td><td class="amt"><b>129億円</b><span class="yz-bar" style="width:38%"></span></td><td class="gv"><b>230億円</b><small><span class="yz-up">▲ 101億円</span>　ほかに令和8年度補正68億円</small></td><td class="who">病院</td><td>外部接続点の集約・適正化を<strong>10/10</strong>で補助。上限は400床〜 6,600万円、200〜399床 4,500万円、<strong>20〜199床 2,100万円</strong>。特定機能病院は上限を増額。</td></tr>
+<tr><td class="nm">パッケージ版電子カルテ導入支援</td><td class="amt"><b>121億円</b><span class="yz-bar" style="width:36%"></span></td><td class="gv"><b>基金の内数</b><small>医療情報化支援基金で対応（金額の記載なし）</small></td><td class="who">医療機関</td><td>国が指定するパッケージ版の導入を補助。補助額は病院の規模別に設定（金額は記載なし）。</td></tr>
+<tr><td class="nm">医療費助成のオンライン資格確認</td><td class="amt"><b>45億円</b><span class="yz-bar" style="width:13%"></span></td><td class="gv"><b>45億円</b><small><span class="yz-same">同額</span></small></td><td class="who">自治体・医療機関・薬局</td><td>システム改修を補助。病院は<strong>上限28.3万円（1/2）</strong>、診療所・薬局は上限5.4万円（3/4）。</td></tr>
+<tr><td class="nm">電子処方箋の機能拡充・利用促進</td><td class="amt"><b>22億円</b><span class="yz-bar" style="width:7%"></span></td><td class="gv"><b>14億円</b><small><span class="yz-dn">▼ 8億円</span></small></td><td class="who">医療機関・薬局</td><td>院内処方機能などの追加を補助。病院は<strong>1/3</strong>、診療所・薬局は1/2。</td></tr>
+</tbody></table>
+<span class="yz-grp">病院以外が対象の補助金（5項目）</span>
+<table class="yz-t yz-g"><thead><tr><th>項目</th><th>要求額</th><th>政府案</th><th>対象</th><th>補助の内容</th></tr></thead><tbody>
+<tr><td class="nm">標準型電子カルテ・導入版</td><td class="amt"><b>93億円</b><span class="yz-bar" style="width:28%"></span></td><td class="gv"><b>金額の記載なし</b><small>保守・運用・展開は委託と記載</small></td><td class="who">未導入の医科診療所</td><td>機器調達の経費などを補助。開発・運用費を含む（うち43億円はデジタル庁計上）。</td></tr>
+<tr><td class="nm">歯科電子カルテの普及</td><td class="amt"><b>54億円</b><span class="yz-bar" style="width:16%"></span></td><td class="gv"><b>1.3億円</b><small>ほかに医療情報化支援基金の内数</small></td><td class="who">歯科医療機関</td><td>導入経費の1/2以内、データ移行費用の1/2（いずれも上限あり）。</td></tr>
+<tr><td class="nm">医療等情報の二次利用の体制構築</td><td class="amt"><b>15億円</b><span class="yz-bar" style="width:4%"></span></td><td class="gv"><b>13億円</b><small><span class="yz-dn">▼ 2億円</span></small></td><td class="who">DX審査支払機構など</td><td>診療情報データベースの運用準備。「補助金」の記載はあるが、金額・補助率は記載なし。</td></tr>
+<tr><td class="nm">サイバーセキュリティ演習の実施助成</td><td class="amt"><b>55百万円</b><span class="yz-bar" style="width:1%"></span></td><td class="gv"><b>55百万円</b><small><span class="yz-same">同額</span></small></td><td class="who">学術団体・職能団体</td><td>演習の実施費用を10/10で助成。1団体の上限は年350万円。</td></tr>
+<tr><td class="nm">大病院向けクラウドネイティブ型製品の開発支援</td><td class="amt"><b>事項要求</b></td><td class="gv"><b>196億円</b><small><span class="yz-up">金額が付いた</span>　2年間の国庫債務負担行為 総額330億円</small></td><td class="who">ベンダー</td><td>電子カルテと部門システムの製品開発費の1/2を補助（上限は部門ごと）。</td></tr>
+</tbody></table>
+<span class="yz-grp kuni">補助金ではないもの（7項目）</span>
+<p class="yz-lead">国が自分で開発するか、委託で行う事業です。病院が申請するものではありません。</p>
+<table class="yz-t yz-g"><thead><tr><th>項目</th><th>要求額</th><th>政府案</th><th>対象</th><th>事業の内容</th></tr></thead><tbody>
+<tr><td class="nm">全国医療情報プラットフォームの開発</td><td class="amt"><b>100億円</b><span class="yz-bar" style="width:30%"></span></td><td class="gv"><b>90億円</b><small><span class="yz-dn">▼ 10億円</span></small></td><td class="who">国の基盤</td><td>オンライン資格確認等システムを拡充し、保健・医療・介護の情報を共有する基盤を整備。</td></tr>
+<tr><td class="nm">電子カルテ情報等の分析サービス開発</td><td class="amt"><b>50億円</b><span class="yz-bar" style="width:15%"></span></td><td class="gv"><b>50億円</b><small><span class="yz-same">同額</span></small></td><td class="who">国の基盤</td><td>電子カルテ情報データベース（仮称）と情報連携基盤の開発。</td></tr>
+<tr><td class="nm">政府の医療DXサービスとのクラウド間連携</td><td class="amt"><b>10億円</b><span class="yz-bar" style="width:3%"></span></td><td class="gv"><b>9.9億円</b><small><span class="yz-same">ほぼ同じ</span></small></td><td class="who">国の基盤</td><td>オンプレミス型前提の接続から、クラウド同士の連携へ移る基盤を構築。</td></tr>
+<tr><td class="nm">セキュリティ人材活用推進事業</td><td class="amt"><b>3.4億円</b><span class="yz-bar" style="width:1%"></span></td><td class="gv"><b>3.4億円</b><small><span class="yz-same">同額</span></small></td><td class="who">病院（支援を受ける側）</td><td>専門人材が調達・構築に関わる仕組みを作り、病院の知見不足を補う。</td></tr>
+<tr><td class="nm">サイバーセキュリティ点検事業</td><td class="amt"><b>2.3億円</b><span class="yz-bar" style="width:1%"></span></td><td class="gv"><b>1.2億円</b><small><span class="yz-dn">▼ 1.1億円</span>　ほかに令和8年度補正1.2億円</small></td><td class="who">特定機能病院（20件程度）</td><td>セキュリティの点検・助言・フォローアップ。</td></tr>
+<tr><td class="nm">サイバーセキュリティ対策調査事業</td><td class="amt"><b>1.2億円</b><span class="yz-bar" style="width:1%"></span></td><td class="gv"><b>1.2億円</b><small><span class="yz-same">同額</span></small></td><td class="who">医療従事者・経営層・システム管理者</td><td>セキュリティ研修と、インシデント発生時の初動対応支援。</td></tr>
+<tr><td class="nm">診療報酬改定DX（共通算定モジュールの開発等）</td><td class="amt"><b>83億円</b><span class="yz-bar" style="width:25%"></span></td><td class="gv"><b>67億円</b><small><span class="yz-dn">▼ 16億円</span></small></td><td class="who">国の基盤（保険局の要求）</td><td>令和8年6月に運用を始めた共通算定モジュール（医科・DPC）に、請求支援機能を追加する開発など。保険局関係の概算要求資料に記載。</td></tr>
+</tbody></table>
+<p class="yz-note"><span class="yz-tag yz-mof">財務省の指摘あり</span>財政制度等審議会の建議（11月20日）で見直しを求められた項目です。くわしくは下の「建議のまとめ」をご覧ください。<br>政府案の金額は、厚生労働省「医療DXの推進（令和9年度予算案における主な事項）」の記載です。「補助の内容」の補助率・上限は概算要求資料の記載で、政府案の資料で変わっていることがあります。申請の可否や金額は、予算成立後の公募要領で確認してください。資料にある職場情報サイトの2項目は、医療DXと直接関係しないため省いています。<br>診療報酬改定DXの出典：<a href="https://www.mhlw.go.jp/content/12401000/001744964.pdf" target="_blank" rel="noopener">令和9年度予算概算要求（保険局関係）の主な事項 ↗</a>　／　<a href="https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/dl/gaiyo-11.pdf" target="_blank" rel="noopener">令和9年度予算案（保険局関係）の主な事項 ↗</a></p>
+</details>
+<h3 class="yz-sub" id="kengi-dx">財政審の建議：医療DX部分のまとめ <span class="yz-asof">財政制度等審議会「令和9年度予算の編成等に関する建議」（2026年11月20日）</span></h3>
+<p class="yz-lead">建議は、電子カルテをクラウドネイティブ型へ移す方針を支持したうえで、<b>移行支援は2030年で区切ること</b>と、<b>電子カルテ保有を要件とする加算の廃止</b>を求めています。建議は財務大臣への提言で、決定ではありません。予算の政府案は12月25日に閣議決定されました（上の「概算要求 → 政府案」の表）。加算の扱いは、今後の診療報酬改定の議論で決まります。</p>
+<details class="yz-fold" id="kengi-fold"><summary><span class="yz-open">建議のまとめを開く ＋</span><span class="yz-close">建議のまとめを閉じる −</span></summary>
+<p class="yz-h4">電子カルテ（医療分野の情報基盤の整備）</p>
+<table class="yz-t yz-k"><thead><tr><th>項目</th><th>建議の内容</th></tr></thead><tbody>
+<tr><td class="nm">オンプレミス型の課題</td><td>国の医療DXサービスとの接続・データ連携が難しい。仕様が乱立し改修が非効率。ネットワークが複雑でサイバー攻撃に弱い。</td></tr>
+<tr><td class="nm">今後の方向</td><td>クラウドネイティブ型の普及を進める。新規開設の診療所は2024年に約73%がクラウド型。</td></tr>
+<tr><td class="nm">費用の見方</td><td>オンプレミス型は機器の定期更新が必要（約200〜300万円）。クラウド型は更新が不要。</td></tr>
+<tr><td class="nm">移行支援</td><td>行う場合は期限を2030年（令和12年）と明確に区切り、以降はクラウドネイティブ型を原則とすることを同時に定める。支援よりも、医療機関への周知が本来必要。</td></tr>
+<tr><td class="nm">診療報酬</td><td>補助金で導入を支援するなら、電子カルテの保有を要件とする加算は二重支援になるため廃止すべき。参考資料は「電子的診療情報連携体制整備加算1」を名指ししている。</td></tr>
+</tbody></table>
+<p class="yz-h4">そのほかの関連項目</p>
+<ul class="yz-list">
+<li><b>医療DX全般：</b>評価をアウトカム・質重視へ転換し、医療DXを推進。出来高払いから包括払いへの転換も求める。</li>
+<li><b>経営情報の見える化（MCDB）：</b>報告項目の追加・細分化、会計基準の統一、職種別の給与・人数の提出義務化。医療法人以外にも提出を義務化。</li>
+<li><b>生活保護の医療扶助：</b>電子処方箋で投薬状況を一元管理。オンライン資格確認の実績ログを頻回受診の把握に活用。</li>
+</ul>
+<p class="yz-h4">査定の材料になるそのほかの資料</p>
+<ul class="yz-list">
+<li><b>財政制度分科会「社会保障」資料（11月4日）：</b>建議のもとになった図表つきの説明資料です。<a href="https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/proceedings/material/zaiseia20261104/02.pdf" target="_blank" rel="noopener">資料の訂正（11月27日） ↗</a></li>
+<li><b>医療情報化支援基金の点検資料（厚生労働省）：</b>電子カルテ・電子処方箋の補助金の効果を問う資料です。電子カルテは、導入率に加えて、入れた後に現場で何が良くなったかを測る指標が求められています。電子処方箋は、薬局では8割を超えたのに対し、医療機関は1割ほどにとどまっています（令和7年6月時点）。<a href="https://www.mhlw.go.jp/jigyo_shiwake/dl/r08_jigyou06a_day1.pdf" target="_blank" rel="noopener">資料（PDF） ↗</a></li>
+</ul>
+<p class="yz-src">出典：<a href="https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20261120/01.pdf" target="_blank" rel="noopener">建議 本文（PDF） ↗</a>　／　<a href="https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20261120/04.pdf#page=42" target="_blank" rel="noopener">社会保障関係の参考資料（PDF・電子カルテは資料Ⅱ-2-42） ↗</a></p>
+<p class="yz-note">建議は財務省側の考え方を示す資料です。厚生労働省や医療団体の意見とは異なることがあります。数字や条件は、必ず各資料の原文で確認してください。</p>
+</details>
+<h3 class="yz-sub" id="yobo-dx">医療団体の要望：医療DX部分のまとめ <span class="yz-asof">概算要求（8月末）の前と、あとに分けています</span></h3>
+<p class="yz-lead">日本医師会と四病院団体協議会（日本病院会・全日本病院協会・日本医療法人協会・日本精神科病院協会）は、概算要求の前に、令和9年度予算への要望を出しています。医療DXで両方に共通するのは、<b>導入時だけでなく維持・更新にかかる費用への支援</b>と、<b>サイバーセキュリティ対策費への公費支援</b>です。概算要求（8月末）のあとも、運用コストへの安定的な予算措置や、カードリーダーの補助金の継続などの要望書が出されています。要望は団体側の考え方で、決定ではありません。</p>
+<table class="yz-t yz-3"><thead><tr><th>論点</th><th class="d">医療団体の要望</th><th class="m">財政審の建議（財務省側）</th><th class="g">政府案（12月25日）</th></tr></thead><tbody>
+<tr><td class="nm">電子カルテの導入・移行の支援</td><td><b>前：</b>公費支援を拡充し、導入・維持の負担をできるだけ小さく（日本医師会）。<br><b>あと：</b>カードリーダーと周辺機器の導入補助金を来年度以降も継続し、条件をゆるめる（三師会 12/25）。</td><td>行う場合は期限を2030年と明確に区切る。</td><td>クラウドネイティブ型電子カルテの普及 329億円。大病院向け製品の開発支援 196億円（2年間の国庫債務負担行為 総額330億円）。</td></tr>
+<tr><td class="nm">維持・更新の費用</td><td><b>前：</b>更新料を含む運用コストに、十分で安定的な予算措置を。あわせて診療報酬の中で恒常的に評価する仕組みを（四病協）。<br><b>あと：</b>同じ内容を政党にも要望（四病協 11/2・11/26）。医療DXの導入・維持の費用は本来全額を国が負担すべき（三師会 12/25）。</td><td>補助金で支援するなら、電子カルテの保有を要件とする加算は二重支援になるため廃止すべき。</td><td>補助の対象として資料にあるのは、導入経費とデータ移行費用。加算の扱いは今後の診療報酬改定の議論。</td></tr>
+<tr><td class="nm">サイバーセキュリティ</td><td><b>前：</b>対策費を価格に転嫁できないため、公費による支援を（日本医師会）。対策費への安定的な予算措置を（四病協）。<br><b>あと：</b>対策にかかる費用と業務負担への支援の拡充を（日本医師会 12/15・三師会 12/25）。</td><td>オンプレミス型はネットワークが複雑で、サイバー攻撃に弱いと指摘。</td><td>サイバーセキュリティ確保事業 230億円（概算要求は129億円）。</td></tr>
+</tbody></table>
+<details class="yz-fold" id="yobo-fold"><summary><span class="yz-open">要望のまとめ（概算要求の前・あと）を開く ＋</span><span class="yz-close">要望のまとめ（概算要求の前・あと）を閉じる −</span></summary>
+<p class="yz-ybg" id="yobo-mae">概算要求の前の要望<small>2026年5月〜8月</small></p>
+<p class="yz-h4">日本医師会「2027（令和9）年度予算要求要望」（2026年7月）　医療DXの適切な推進のための予算確保</p>
+<p class="yz-lead">6項目について、新たな予算措置と現行予算の大幅な増額を求めています。金額や補助率の記載はありません。</p>
+<table class="yz-t yz-y"><thead><tr><th>要望の項目</th><th>要望の内容</th><th>政府案で近い項目</th></tr></thead><tbody>
+<tr><td class="nm">(1) サイバーセキュリティ対策費用の支援</td><td>保険医療機関は対策費を価格に転嫁できないため、公費で支援する。</td><td class="nr">サイバーセキュリティ確保事業 230億円</td></tr>
+<tr><td class="nm">(2) オンライン資格確認・標準型電子カルテなどの導入・維持の支援</td><td>標準型電子カルテなどを入れれば、追加費用なしで電子処方箋などを使えるようにする。医療情報化支援基金などの公費支援を拡充し、導入・維持の費用をできるだけ小さくする。</td><td class="nr">クラウドネイティブ型電子カルテの普及 329億円／パッケージ版は基金の内数／標準型電子カルテ・導入版は金額の記載なし</td></tr>
+<tr><td class="nm">(3) HPKIカードの発行支援と利用環境の整備</td><td>認証局の運営費を増やし、すべての医師がHPKIカードを持てるよう発行事務費も措置する。リモート署名サービスは国が公費で整備・運営する。2030年の次期暗号方式への移行にも予算を求める。</td><td class="nr">「医療DXの推進」の資料には記載なし</td></tr>
+<tr><td class="nm">(4) 医療DX人材の育成・確保の支援</td><td>IT業務への対応が難しい小規模・高齢化した医療機関のために、ITリテラシー教育と人材確保を公的に支援する。</td><td class="nr">セキュリティ人材活用推進事業 3.4億円（セキュリティ分野）</td></tr>
+<tr><td class="nm">(5) 医療情報連携の推進と環境整備</td><td>標準規格・統一コードの整備と安全なネットワーク運用を進める。地域医療情報連携ネットワークの継続・広域化、災害対策、セキュリティ対策の財源を確保する。</td><td class="nr">全国医療情報プラットフォームの開発 90億円（地域医療情報連携ネットワークは資料に記載なし）</td></tr>
+<tr><td class="nm">(6) AI・IoTの研究開発と社会実装の支援</td><td>基礎研究から実用化までの財政支援と、医療機関での導入支援（ハード・ソフトの両面）。</td><td class="nr">「医療DXの推進」の資料には記載なし</td></tr>
+</tbody></table>
+<p class="yz-h4">四病院団体協議会「令和9年度予算概算要求に関する要望」（2026年5月21日・厚生労働大臣宛て）</p>
+<table class="yz-t yz-k"><thead><tr><th>項目</th><th>要望の内容</th></tr></thead><tbody>
+<tr><td class="nm">全体の位置づけ</td><td>最重要要望は「物価変動・人件費高騰に迅速に対応できる持続可能な医療財政・報酬体系の創設」。その4つの具体策の1つに「医療DXの高度化に見合った財政支援」を挙げ、重要要望として「医療DX推進に対する予算措置」を立てている。</td></tr>
+<tr><td class="nm">求めている予算措置</td><td>電子カルテの更新料を含む継続的な運用コストと、サイバーセキュリティ対策費に対する、十分で安定的な予算措置。</td></tr>
+<tr><td class="nm">電子カルテの費用の見方</td><td>導入時の初期費用のほか、バージョンアップ対応費、ライセンス更新料、保守契約費、クラウド利用料が続けて発生し、制度改正のたびに追加の負担が生じる。</td></tr>
+<tr><td class="nm">診療報酬との関係</td><td>一時的な経費ではなく恒常的なコストなので、診療報酬の中で恒常的に評価する仕組みを求めている。</td></tr>
+<tr><td class="nm">考え方</td><td>個々の医療機関の経営課題ではなく、国としての基盤整備だとしている。</td></tr>
+<tr><td class="nm">そのほか（別紙）</td><td>オンライン診療などの環境整備への財政補助。キャッシュレス決済などの整備費用への支援。</td></tr>
+</tbody></table>
+<p class="yz-h4">そのほかの動き</p>
+<ul class="yz-list">
+<li><b>四病協の財務大臣宛て要望（6月19日）：</b>骨太の方針2026に向けた要望で、医療DXなどへの重点投資を挙げています。<a href="https://ajhc.or.jp/siryo/20260619yobo.pdf" target="_blank" rel="noopener">要望書（PDF） ↗</a></li>
+<li><b>税制の要望（8月）：</b>日本医師会・四病協とも、医療DXの設備投資を支援する税制措置を求めています。<a href="https://ajhc.or.jp/siryo/20260821_4byokyoyobo.pdf" target="_blank" rel="noopener">四病協 令和9年度税制改正要望の重点事項（PDF） ↗</a></li>
+</ul>
+<p class="yz-ybg" id="yobo-after">概算要求のあとの要望<small>2026年9月〜12月</small></p>
+<p class="yz-lead">8月末の概算要求のあとに出された要望書です。団体が公表している要望書の本文で確認したものだけを載せています。</p>
+<table class="yz-t yz-a"><thead><tr><th>日付</th><th>団体・宛先</th><th>内容</th><th>要望書（一次情報）</th></tr></thead><tbody>
+<tr><td class="dt">11/2<br>11/26</td><td class="og">四病院団体協議会<br>自由民主党宛て（11/2）<br>国民民主党宛て（11/26）</td><td>「令和9年度予算概算要求に関する要望」。重要要望の「医療DX推進に対する予算措置」は、5月の厚生労働大臣宛てと同じ内容です。<ul>
+<li>電子カルテの更新料を含む継続的な運用コストと、サイバーセキュリティ対策費に、十分で安定的な予算措置を講じる。</li>
+<li>あわせて、診療報酬の中で恒常的に評価する仕組みをつくる。</li>
+</ul><small>自由民主党宛ての本文で確認。国民民主党宛ては同じ題名の要望書です。</small></td><td class="lk"><a href="https://www.hospital.or.jp/site/news/file/1793587248.pdf" target="_blank" rel="noopener">自由民主党宛て（PDF） ↗</a><br><a href="https://www.hospital.or.jp/site/news/file/1796801342.pdf" target="_blank" rel="noopener">国民民主党宛て（PDF） ↗</a></td></tr>
+<tr><td class="dt">12/15</td><td class="og">日本医師会<br>厚生労働省 政策統括官（情報政策担当）宛て</td><td>「第2世代顔認証付きカードリーダー導入等に関する要望書」<ul>
+<li>第2世代カードリーダーの在庫切れへの早急な対策と情報共有。</li>
+<li>第2世代カードリーダーや資格確認端末など周辺機器の導入補助金を、来年度以降も続ける。</li>
+<li>オンライン資格確認などの医療DXへの対応や、サイバーセキュリティ対策にかかる費用と業務負担への支援を広げる（維持費・システム更新費・セキュリティ対策への支援が足りないとしている）。</li>
+</ul></td><td class="lk"><a href="https://www.med.or.jp/dl-med/teireikaiken/20261216_1.pdf" target="_blank" rel="noopener">要望書（PDF） ↗</a></td></tr>
+<tr><td class="dt">12/25</td><td class="og">日本医師会・日本歯科医師会・日本薬剤師会（三師会）<br>厚生労働大臣宛て</td><td>「第2世代顔認証付きカードリーダー導入等に関する要望書」<ul>
+<li>第2世代カードリーダーの安定供給に向けた対応（在庫切れ対策と情報共有）。</li>
+<li>カードリーダーと周辺機器の導入補助金を、来年度以降も続ける。</li>
+<li>補助金の条件をゆるめる（資格確認端末だけの買い替えにも使えるようにする）。</li>
+<li>医療DXへの対応とサイバーセキュリティ対策にかかる費用・業務負担への支援を広げる。医療DXの導入・維持・セキュリティ対策の費用は、本来は全額を国が負担すべきだとしている。</li>
+</ul></td><td class="lk"><a href="https://www.med.or.jp/dl-med/teireikaiken/20261225.pdf" target="_blank" rel="noopener">要望書（PDF） ↗</a></td></tr>
+</tbody></table>
+<p class="yz-note">9月30日の四病院団体協議会の総合部会では、電子カルテのクラウド移行への補助を2028年度以降も続けることなどで意見が一致したと報じられています。ただし団体が公表した文書を確認できていないため、この表には入れていません（報道：<a href="https://gemmed.ghc-j.com/?p=76849" target="_blank" rel="noopener">GemMed ↗</a>　<a href="https://www.cbnews.jp/news/entry/20260930173359" target="_blank" rel="noopener">CBnewsマネジメント ↗</a>）。</p>
+<p class="yz-src">出典：日本医師会 <a href="https://www.med.or.jp/dl-med/teireikaiken/20260722_21.pdf" target="_blank" rel="noopener">2027（令和9）年度予算要求要望 概要（PDF） ↗</a>　／　<a href="https://www.med.or.jp/dl-med/teireikaiken/20260722_22.pdf" target="_blank" rel="noopener">同 本文（PDF） ↗</a>　／　四病院団体協議会 <a href="https://ajhc.or.jp/siryo/20260521yobo.pdf" target="_blank" rel="noopener">令和9年度予算概算要求に関する要望（PDF） ↗</a></p>
+<p class="yz-note">「政府案で近い項目」は、要望と政府案の項目を見比べやすいように並べたもので、要望に対する国の回答ではありません。要望は医療団体側の考え方を示す資料です。内容は必ず各資料の原文で確認してください。</p>
+</details>
+<h3 class="yz-sub" id="shinryo-dx">参考：診療報酬のDX関係の加算・見直し <span class="yz-asof">令和8年度診療報酬改定</span></h3>
+<p class="yz-lead">予算（補助金）とは別に、診療報酬でもDXの体制や活用が評価されています。令和8年度改定で新設・見直しされた主な項目を、厚生労働省「令和8年度診療報酬改定の概要」からまとめました。</p>
+<details class="yz-fold" id="shinryo-fold"><summary><span class="yz-open">22項目の一覧を開く ＋</span><span class="yz-close">22項目の一覧を閉じる −</span></summary>
+<span class="yz-grp byo">加算・診療料（医科・訪問看護　12項目）</span>
+<table class="yz-t yz-s"><thead><tr><th>項目</th><th>区分</th><th>点数など</th><th>内容</th></tr></thead><tbody>
+<tr><td class="nm">電子的診療情報連携体制整備加算<br><span class="yz-tag yz-mof">財務省の指摘あり</span></td><td class="kd">新設</td><td class="pt">初診時 加算1 15点／2 9点／3 4点、再診時 2点（各月1回）。入院初日 加算1 160点／2 80点</td><td>電子カルテ情報共有サービスなどによる診療情報連携の体制を評価。共通要件（オンライン請求、明細書の無償交付、オンライン資格確認の体制、マイナ保険証利用率30%以上、掲示など）を満たすと加算3、さらに追加要件（電子処方箋、電子カルテ、電子カルテ情報共有サービス等の活用など）のいずれかを満たすと加算2、すべて満たすと加算1。医療DX推進体制整備加算と医療情報取得加算は廃止。</td></tr>
+<tr><td class="nm">充実管理加算</td><td class="kd">新設</td><td class="pt">加算1 30点／2 20点／3 10点</td><td>外来データ提出加算に代わる評価。生活習慣病管理の実績（加算1は上位20%、加算2は上位50%）と、外来データの提出が要件。</td></tr>
+<tr><td class="nm">遠隔連携診療料</td><td class="kd">見直し</td><td class="pt">外来・訪問・入院 各900点（改定前は750点／500点）</td><td>対象患者を拡大（希少がん、小児慢性特定疾病、医療的ケア児、治療中の悪性腫瘍、慢性維持透析など）。</td></tr>
+<tr><td class="nm">訪問看護医療情報連携加算</td><td class="kd">新設</td><td class="pt">1,000円（月1回）</td><td>ICTで他機関の医療・ケア情報を取得して活用した場合に算定。連携機関5機関以上、情報をサーバーで一元管理する体制などが基準。</td></tr>
+<tr><td class="nm">往診時医療情報連携加算</td><td class="kd">要件変更</td><td class="pt">200点（変更なし）</td><td>被支援側が機能強化型の在宅療養支援診療所・病院以外でも算定できるようになった。</td></tr>
+<tr><td class="nm">在宅医療情報連携加算</td><td class="kd">要件変更</td><td class="pt">点数の変更なし</td><td>ICTによる情報連携の体制要件を明示（サーバーでの一元管理、同意した者だけで共有、常時の閲覧・共有、安全管理ガイドラインの参照など）。</td></tr>
+<tr><td class="nm">特定集中治療室遠隔支援加算</td><td class="kd">要件変更</td><td class="pt">—</td><td>支援を受ける側の対象を特定集中治療室管理料2・3に拡大。支援側は管理料1の届出だけを要件とし、所在地の基準を廃止。</td></tr>
+<tr><td class="nm">救急時医療情報取得加算</td><td class="kd">新設</td><td class="pt">50点（月1回）</td><td>救急外来医学管理料を算定する意識障害の患者について、救急時医療情報閲覧機能と電子処方箋管理サービスで最新の情報を取得した場合に算定。</td></tr>
+<tr><td class="nm">遠隔電子処方箋活用加算</td><td class="kd">新設</td><td class="pt">10点（月1回）</td><td>情報通信機器を用いた医学管理で、電子処方箋管理サービスによる薬剤情報の確認と重複投薬等のチェックを行い、電子処方箋を発行した場合に算定。</td></tr>
+<tr><td class="nm">訪問看護遠隔診療補助料</td><td class="kd">新設</td><td class="pt">医療機関の看護師等 265点（1日につき・月1回）／訪問看護ステーション 2,650円（1日につき）</td><td>看護師等が患者のそばにいて、医師が情報通信機器で診療する形（D to P with N）の評価。</td></tr>
+<tr><td class="nm">看護師等遠隔診療の検査・注射・処置の実施料</td><td class="kd">新設</td><td class="pt">検査 1種類100点・2種類以上150点、注射 100点、処置 1種類100点・2種類150点</td><td>看護師等が同席する遠隔診療の中で、検査・注射・処置を行った場合の評価。</td></tr>
+<tr><td class="nm">情報通信機器を用いた指導の評価</td><td class="kd">新設</td><td class="pt">外来栄養食事指導料の追加的な指導 50点／45点、在宅療養指導料 148点、プログラム医療機器等指導管理料 78点、在宅振戦等刺激装置治療指導管理料 705点</td><td>情報通信機器を用いて指導・管理を行った場合の区分を新設。外来栄養食事指導料の電話による指導は廃止。</td></tr>
+</tbody></table>
+<span class="yz-grp">DXの活用で要件が変わったもの（8項目）</span>
+<table class="yz-t yz-s"><thead><tr><th>項目</th><th>区分</th><th>点数など</th><th>内容</th></tr></thead><tbody>
+<tr><td class="nm">医師事務作業補助体制加算</td><td class="kd">要件変更</td><td class="pt">配置人数の数え方</td><td>生成AIを使う医療文書作成補助システムを導入すると1人を1.2人、さらに音声入力・RPA・患者向け説明動画のいずれかを使うと1人を1.3人として数えられる。</td></tr>
+<tr><td class="nm">情報通信機器等を用いた看護業務の効率化</td><td class="kd">新設（施設基準）</td><td class="pt">看護要員の配置</td><td>見守り（映像・センサー）、記録（音声入力・自動サマリー）、情報共有（インカム・モバイル端末）を使う病棟は、看護要員の配置が1割以内で減っても入院料の所定点数を算定できる。</td></tr>
+<tr><td class="nm">データ提出加算</td><td class="kd">要件変更</td><td class="pt">届出が必須の入院料</td><td>精神病棟入院基本料15対1・18対1・20対1でも新たに必須に。令和10年5月31日までは経過措置。</td></tr>
+<tr><td class="nm">機能強化加算</td><td class="kd">要件変更</td><td class="pt">80点（変更なし）</td><td>外来データ提出加算または在宅データ提出加算の届出が望ましいとされ、業務継続計画の策定と定期的な見直しが加わった。</td></tr>
+<tr><td class="nm">地域包括診療料等</td><td class="kd">要件変更</td><td class="pt">服薬管理の要件</td><td>電子処方箋システム等を活用し、残薬の状況を聞き取って処方を調整することが加わった。</td></tr>
+<tr><td class="nm">施設基準等の届出</td><td class="kd">見直し</td><td class="pt">オンライン申請</td><td>保険医療機関等電子申請・届出等システムで、324の施設基準がオンラインで届け出られる（令和8年1月26日時点）。</td></tr>
+<tr><td class="nm">診療録管理体制加算</td><td class="kd">見直し</td><td class="pt">区分と要件を見直し（改定前は加算1 140点／2 100点／3 30点）</td><td>サイバーセキュリティ対策の要件を見直し、入院の電子的診療情報連携体制整備加算の新設とあわせて区分を整理。改定後の区分と点数は出典の資料で確認を。</td></tr>
+<tr><td class="nm">情報通信機器を用いた診療の施設基準</td><td class="kd">見直し</td><td class="pt">オンライン診療の届出要件</td><td>オンライン診療指針のチェックリストのウェブサイト掲示、医療広告ガイドラインの遵守、向精神薬を処方するときの電子処方箋による重複投薬等のチェック（令和10年5月31日までは代替手段も可）を追加。</td></tr>
+</tbody></table>
+<span class="yz-grp kuni">歯科・調剤（2項目）</span>
+<table class="yz-t yz-s"><thead><tr><th>項目</th><th>区分</th><th>点数など</th><th>内容</th></tr></thead><tbody>
+<tr><td class="nm">電子的歯科診療情報連携体制整備加算</td><td class="kd">再編</td><td class="pt">初診時 加算1 9点／2 4点、再診時 2点</td><td>医療DX推進体制整備加算を再編。オンライン請求・明細書の無償交付・オンライン資格確認の体制などが共通要件。</td></tr>
+<tr><td class="nm">電子的調剤情報連携体制整備加算</td><td class="kd">新設</td><td class="pt">8点（月1回）</td><td>電子処方箋システムによる重複投薬等のチェック体制と、マイナ保険証利用率（3か月前で30%以上）が要件。医療DX推進体制整備加算と医療情報取得加算は廃止して統合。</td></tr>
+</tbody></table>
+<p class="yz-src">出典：厚生労働省「令和8年度診療報酬改定の概要」　<a href="https://www.mhlw.go.jp/content/12400000/001681336.pdf" target="_blank" rel="noopener">7. 外来医療 ↗</a>　／　<a href="https://www.mhlw.go.jp/content/12400000/001703849.pdf" target="_blank" rel="noopener">6. 入院（共通事項） ↗</a>　／　<a href="https://www.mhlw.go.jp/content/12400000/001671032.pdf" target="_blank" rel="noopener">3. 急性期・高度急性期 ↗</a>　／　<a href="https://www.mhlw.go.jp/content/12400000/001686053.pdf" target="_blank" rel="noopener">8. 在宅医療 ↗</a>　／　<a href="https://www.mhlw.go.jp/content/12400000/001671033.pdf" target="_blank" rel="noopener">9. 訪問看護 ↗</a>　／　<a href="https://www.mhlw.go.jp/content/12400000/001671913.pdf" target="_blank" rel="noopener">歯科 ↗</a>　／　<a href="https://www.mhlw.go.jp/content/12400000/001717704.pdf" target="_blank" rel="noopener">調剤 ↗</a></p>
+<p class="yz-note"><span class="yz-tag yz-mof">財務省の指摘あり</span>財政制度等審議会の建議（11月20日）が、加算1（電子カルテの保有が要件）の廃止を求めている項目です。提言であり、決定ではありません。<br>点数・要件は改定の概要資料の記載をまとめたものです。算定にあたっては、告示・通知・疑義解釈で必ず確認してください。</p>
+</details>
+</section>
+<script id="yosan-js">/* 政策・予算の基本資料：#gaisan-items／#kengi-dx へ飛んだとき、たたんである一覧を開く */
+(function(){var M={'gaisan-items':'gaisan-fold','kengi-dx':'kengi-fold','shinryo-dx':'shinryo-fold','yobo-dx':'yobo-fold','yobo-mae':'yobo-fold','yobo-after':'yobo-fold'};
+function go(){var id=decodeURIComponent(location.hash.slice(1));if(!M[id])return;var d=document.getElementById(M[id]);if(d)d.open=true;}
+window.addEventListener('hashchange',go);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href="#gaisan-items"],a[href="#kengi-dx"],a[href="#shinryo-dx"],a[href="#yobo-dx"],a[href="#yobo-mae"],a[href="#yobo-after"]');if(!a)return;var d=document.getElementById(M[a.getAttribute('href').slice(1)]);if(d)d.open=true;});
+go();})();</script>
+<!-- mk-yosan:end -->

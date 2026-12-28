@@ -489,6 +489,12 @@ def main():
             th += medikoto_header_rows.run(os.path.join(root, 'index.html'))
         except Exception as ex:
             th.append('!! 推進方針・予算の行: %s（ナビの処理は続ける）' % ex)
+        # 政策・予算の基本資料の面（2026-12-28追加）。作成側で面が作り直されて古い内容に戻っても、控え（tools/yosan_face.html）で元に戻す
+        try:
+            import medikoto_yosan_keep
+            th += medikoto_yosan_keep.run(root)
+        except Exception as ex:
+            th.append('!! 政策・予算の基本資料: %s（ナビの処理は続ける）' % ex)
         # 本文検索データの分離（2026-10-16追加）：index.html の search-data を search-data.json に合流させ、ページ側は直近分だけ残す
         try:
             import medikoto_searchdata

@@ -495,6 +495,12 @@ def main():
             th += medikoto_yosan_keep.run(root)
         except Exception as ex:
             th.append('!! 政策・予算の基本資料: %s（ナビの処理は続ける）' % ex)
+        # 奥付の編集者紹介（2026-12-30追加）。作成側で消えても、控え（tools/editor_note.html）で元に戻す
+        try:
+            import medikoto_editor_keep
+            th += medikoto_editor_keep.run(root)
+        except Exception as ex:
+            th.append('!! 編集者紹介: %s（ナビの処理は続ける）' % ex)
         # 本文検索データの分離（2026-10-16追加）：index.html の search-data を search-data.json に合流させ、ページ側は直近分だけ残す
         try:
             import medikoto_searchdata

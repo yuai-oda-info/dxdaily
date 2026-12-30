@@ -54,3 +54,15 @@ GitHub Pagesのデプロイが走るようにしている。ただし、これ�
   （上げると、次の公開で控えが新しい内容に更新される。上げないと控えは古いままになる）。
 - `tools/medikoto_yosan_keep.py`・`tools/yosan_face.html`・`fix_sitenav.py` の中の呼び出しは消さない。
 - 要望は、団体が公表している要望書の本文で確認したものだけを載せる（報道でしか確認できないものは表に入れない）。
+
+## 奥付の「編集者紹介」は控えで守る（2026-12-30）
+
+ポータル（index.html）の奥付に「編集者紹介」（`<!-- mk-editor:start -->`〜`<!-- mk-editor:end -->`）を置いた。
+場所は「編集方針」の下・奥付の共通ナビ（`nav.sitenav.bottom`）の上。見出し「編集者紹介」の横に小さな似顔絵、
+その下（名前と経歴）は折りたたみ（`details#henshusha`。最初は閉じている）。
+
+- 控えは `tools/editor_note.html`。`tools/fix_sitenav.py` が毎朝 `tools/medikoto_editor_keep.py` を呼び、
+  編集者紹介が無い／版の印が無い／版が控えより古いときは、控えで元に戻す。
+- 版の印は先頭の `<!-- mk-editor-rev:YYYYMMDD.N -->`。**直したら、この数字を必ず上げる**。
+- `tools/medikoto_editor_keep.py`・`tools/editor_note.html`・`fix_sitenav.py` の中の呼び出しは消さない。
+- 文面（経歴）はユーザー本人が決めたもの。勝手に書き足さない・言い換えない。
